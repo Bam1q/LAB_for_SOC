@@ -3,6 +3,7 @@
 A practical, hands-on lab focused on building a secure log management pipeline within AWS to detect and investigate simulated SSH Brute Force attacks. This project demonstrates skills in cloud networking, log collection with Fluent Bit, data storage on S3, and data analytics using Amazon Athena (SQL).
 
 ## 🚀 Overview
+<img width="1024" height="484" alt="f604878f-ef19-4753-8737-ae938b15e54b" src="https://github.com/user-attachments/assets/cf489a7d-017a-4b36-b9c2-ecbb7c769d94" />
 
 This lab demonstrates a full "Threat to Insight" lifecycle:
 1.  **Attack:** Simulating an SSH Brute Force attack from a Kali Linux host against an Ubuntu Victim server.
